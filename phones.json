@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "iPhone 15",
+    "price": 999,
+    "description": "Apple smartphone with A16 chip, excellent camera, and iOS ecosystem."
+  },
+  {
+    "id": 2,
+    "name": "Samsung Galaxy S24",
+    "price": 899,
+    "description": "Flagship Android phone with powerful performance and high-quality display."
+  },
+  {
+    "id": 3,
+    "name": "Google Pixel 8",
+    "price": 799,
+    "description": "Clean Android experience with advanced AI features and great camera."
+  },
+  {
+    "id": 4,
+    "name": "OnePlus 12",
+    "price": 749,
+    "description": "Fast and smooth performance with high refresh rate display and fast charging."
+  },
+  {
+    "id": 5,
+    "name": "Xiaomi 14",
+    "price": 699,
+    "description": "Affordable flagship with strong performance and premium design."
+  }
+]
